@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escritório Elite | Advocacia</title>
+
+  <!-- ===== ESTILO PRINCIPAL ===== -->
+  <style>
+    :root {
+      --cor-primaria: #0b1c2d; /* azul jurídico */
+      --cor-secundaria: #c9a24d; /* dourado */
+      --cor-fundo: #f5f6f8;
+      --cor-texto: #1a1a1a;
+      --cor-branco: #ffffff;
+    }
+
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: var(--cor-primaria);
+      color: var(--cor-branco);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: var(--cor-branco);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--cor-secundaria);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(rgba(11,28,45,0.85), rgba(11,28,45,0.85)),
+        url("pag.inicial/image/imagemlogo.png") center/cover;
+      color: var(--cor-branco);
+      padding: 100px 40px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 30px;
+      background: var(--cor-secundaria);
+      color: var(--cor-primaria);
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: opacity 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    /* ===== SEÇÕES ===== */
+    section {
+      padding: 80px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h3 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      text-align: center;
+      color: var(--cor-primaria);
+    }
+
+    /* ===== ÁREAS DE ATUAÇÃO ===== */
+    .areas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--cor-branco);
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h4 {
+      margin-bottom: 15px;
+      color: var(--cor-primaria);
+    }
+
+    /* ===== SOBRE ===== */
+    .sobre {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .sobre p {
+      font-size: 17px;
+    }
+
+    /* ===== CONTATO ===== */
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 14px;
+      background: var(--cor-primaria);
+      color: var(--cor-branco);
+      border: none;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #081524;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--cor-primaria);
+      color: var(--cor-branco);
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 60px;
+      font-size: 14px;
+    }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width: 768px) {
+      .sobre {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== TOPO ===== -->
+  <header>
+    <h1>Escritório Elite</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#areas">Áreas</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="pag.inicial/contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <h2>Excelência, Ética e Resultados</h2>
+    <p>Atuação jurídica estratégica e personalizada para proteger seus direitos com segurança e profissionalismo.</p>
+    <a href="pag.inicial/contato.html" class="btn">Fale com um Advogado</a>
+  </div>
+
+  <!-- ===== ÁREAS ===== -->
+  <section id="areas">
+    <h3>Áreas de Atuação</h3>
+    <div class="areas">
+      <div class="card">
+        <h4>Direito Civil</h4>
+        <p>Contratos, indenizações, responsabilidade civil e obrigações.</p>
+      </div>
+      <div class="card">
+        <h4>Direito Trabalhista</h4>
+        <p>Defesa de empregados e empregadores em ações trabalhistas.</p>
+      </div>
+      <div class="card">
+        <h4>Direito Empresarial</h4>
+        <p>Assessoria jurídica estratégica para empresas e empresários.</p>
+      </div>
+      <div class="card">
+        <h4>Direito Previdenciário</h4>
+        <p>Aposentadorias, benefícios e revisões junto ao INSS.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section id="sobre">
+    <h3>Sobre o Escritório</h3>
+    <div class="sobre">
+      <p>
+        Somos um escritório de advocacia com atuação moderna, ética e focada em resultados. Trabalhamos com atendimento humanizado, transparência e estratégias jurídicas personalizadas para cada cliente.
+      </p>
+      <p>
+        Nossa missão é oferecer segurança jurídica e soluções eficazes, sempre respeitando os mais altos padrões profissionais.
+      </p>
+    </div>
+  </section>
+
+  
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer>
+    <p>© 2025 Escritório Elite Advocacia • Todos os direitos reservados</p>
+    <p>Desenvolvido por Arthur Martins</p>
+  </footer>
+
+  <!-- ===== SCRIPT ===== -->
+
+</body>
+</html>
